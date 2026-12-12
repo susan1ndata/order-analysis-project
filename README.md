@@ -22,3 +22,4 @@ This project analyzes customer orders to understand sales trends, top-selling pr
 Eloho Susan Agbado
 Data Analyst | SQL, Excel, Power BI
 [LinkedIn](https://www.linkedin.com/in/eloho-agbado-8a8235395)
+![Dashboard](dashboard.jpg)
